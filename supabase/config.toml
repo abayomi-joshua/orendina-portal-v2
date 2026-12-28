@@ -1,0 +1,82 @@
+project_id = "vumoubhczqauqtmhnmjx"
+
+[functions.partner-onboard]
+verify_jwt = true
+
+[functions.partner-lead-submit]
+verify_jwt = true
+
+[functions.event-register]
+verify_jwt = true
+
+[functions.partner-learning-register]
+verify_jwt = true
+
+[functions.event-reserve-paystack]
+verify_jwt = true
+
+[functions.paystack-event-webhook]
+verify_jwt = false
+
+[functions.admin-verify-learning-attendance]
+verify_jwt = true
+
+[functions.admin-review-partner]
+verify_jwt = true
+
+[functions.admin-review-commission]
+verify_jwt = true
+
+[functions.admin-adjust-commission]
+verify_jwt = true
+
+[functions.admin-review-lead]
+verify_jwt = true
+
+[functions.admin-manage-event]
+verify_jwt = true
+
+[functions.admin-manage-event-offer]
+verify_jwt = true
+
+[functions.admin-manage-commission-rule]
+verify_jwt = true
+
+[functions.event-order-status]
+verify_jwt = false
+
+[functions.admin-attribute-payment]
+verify_jwt = true
+
+[functions.partner-mission-submit]
+verify_jwt = true
+
+[functions.admin-manage-mission]
+verify_jwt = true
+
+[functions.admin-review-mission]
+verify_jwt = true
+
+[functions.admin-manage-learning-resource]
+verify_jwt = true
+
+[functions.partner-learning-progress]
+verify_jwt = true
+
+[functions.partner-assessment-get]
+verify_jwt = true
+
+[functions.partner-assessment-submit]
+verify_jwt = true
+
+[functions.admin-create-assessment]
+verify_jwt = true
+
+[functions.admin-award-learning-completion]
+verify_jwt = true
+
+[functions.admin-manage-event-session]
+verify_jwt = true
+
+[functions.admin-manage-event-recording]
+verify_jwt = true
